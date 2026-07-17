@@ -1,0 +1,6 @@
+com/novabank/payments/PaymentRequest.class
+com/novabank/payments/PaymentLog.class
+com/novabank/payments/Payment.class
+com/novabank/payments/PaymentEventPublisher.class
+com/novabank/payments/PaymentInitiationService.class
+com/novabank/payments/PaymentInitiationApplication.class

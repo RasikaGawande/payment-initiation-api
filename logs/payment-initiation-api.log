@@ -1,0 +1,3 @@
+2026-07-17T09:01:12Z INFO payment-initiation-api payment-302 Accepted transfer payment_id=PAY-90021 amount=1250.0 currency=INR
+2026-07-17T09:01:12Z INFO payment-initiation-api payment-302 Published payment.validation.request correlation_id=PAY-90021
+2026-07-17T09:01:12Z INFO payment-initiation-api payment-302 Payment accepted status=PENDING_VALIDATION published_events=1
